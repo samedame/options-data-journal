@@ -1,37 +1,13 @@
 {
   "jobs": {
     "snapshot": {
-      "last_detail": "SPY:failed; QQQ:failed; IWM:failed",
+      "last_detail": "SPY:ok; QQQ:ok; IWM:ok",
       "last_failure_utc": "2026-12-03T14:46:20Z",
-      "last_run_utc": "2026-12-03T14:46:20Z",
-      "last_slot": "2026-12-02/close",
-      "last_status": "failed",
-      "last_success_utc": "2026-12-02T20:51:12Z",
+      "last_run_utc": "2026-12-03T20:51:11Z",
+      "last_slot": "2026-12-03/close",
+      "last_status": "ok",
+      "last_success_utc": "2026-12-03T20:51:11Z",
       "slots": {
-        "2026-11-04/close": {
-          "status": "ok",
-          "ts_utc": "2026-11-04T20:51:24Z"
-        },
-        "2026-11-05/close": {
-          "status": "ok",
-          "ts_utc": "2026-11-05T20:51:25Z"
-        },
-        "2026-11-05/open": {
-          "status": "failed",
-          "ts_utc": "2026-11-05T14:46:49Z"
-        },
-        "2026-11-09/open": {
-          "status": "failed",
-          "ts_utc": "2026-11-09T14:46:49Z"
-        },
-        "2026-11-11/close": {
-          "status": "ok",
-          "ts_utc": "2026-11-11T20:58:23Z"
-        },
-        "2026-11-12/open": {
-          "status": "failed",
-          "ts_utc": "2026-11-12T14:46:48Z"
-        },
         "2026-11-16/close": {
           "status": "ok",
           "ts_utc": "2026-11-16T20:51:04Z"
@@ -123,6 +99,10 @@
         "2026-12-02/open": {
           "status": "failed",
           "ts_utc": "2026-12-02T14:46:29Z"
+        },
+        "2026-12-03/close": {
+          "status": "ok",
+          "ts_utc": "2026-12-03T20:51:11Z"
         },
         "2026-12-03/open": {
           "status": "failed",
