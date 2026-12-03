@@ -1,0 +1,760 @@
+{
+  "month": "2026-11",
+  "snapshots": [
+    {
+      "date": "2026-11-04",
+      "hhmm": "1550",
+      "meta": {
+        "date": "2026-11-04",
+        "expiries_fetched": 15,
+        "filters": {
+          "dte_max": 60,
+          "dte_min": 0,
+          "moneyness_pct": 15
+        },
+        "flag_counts": {
+          "crossed_market": 0,
+          "iv_divergence": 206,
+          "missing_oi": 0,
+          "parity_violation": 1180,
+          "stale_last": 1481,
+          "wide_spread": 0,
+          "zero_ask": 19,
+          "zero_bid": 198
+        },
+        "greeks_inputs_defaulted": false,
+        "hhmm": "1550",
+        "library_versions": {
+          "numpy": "2.5.4",
+          "odj": "0.1.0",
+          "pandas": "3.1.0",
+          "pyarrow": "26.0.1",
+          "python": "3.12.15",
+          "scipy": "1.18.1",
+          "yfinance": "1.8.0"
+        },
+        "market_open_at_fetch": true,
+        "parquet_bytes": 158067,
+        "pin_only": false,
+        "pinned_rows": 0,
+        "provider": "yfinance",
+        "q_source": "yfinance:info.trailingAnnualDividendYield",
+        "q_used": 0.0075058,
+        "r_source": "yfinance:^IRX",
+        "r_used": 0.040250000953674314,
+        "rows": 2730,
+        "slot": "close",
+        "snapshot_ts_utc": "2026-11-04T20:51:11Z",
+        "underlying": "SPY",
+        "underlying_price": 766.9949951171875,
+        "unusable_flags": [
+          "zero_bid",
+          "zero_ask",
+          "crossed_market",
+          "wide_spread"
+        ],
+        "usable_pct": 92.75,
+        "usable_rows": 2532
+      },
+      "rows": 2730,
+      "slot": "close"
+    },
+    {
+      "date": "2026-11-05",
+      "hhmm": "1550",
+      "meta": {
+        "date": "2026-11-05",
+        "expiries_fetched": 14,
+        "filters": {
+          "dte_max": 60,
+          "dte_min": 0,
+          "moneyness_pct": 15
+        },
+        "flag_counts": {
+          "crossed_market": 0,
+          "iv_divergence": 200,
+          "missing_oi": 0,
+          "parity_violation": 1002,
+          "stale_last": 966,
+          "wide_spread": 0,
+          "zero_ask": 14,
+          "zero_bid": 107
+        },
+        "greeks_inputs_defaulted": false,
+        "hhmm": "1550",
+        "library_versions": {
+          "numpy": "2.5.4",
+          "odj": "0.1.0",
+          "pandas": "3.1.0",
+          "pyarrow": "26.0.1",
+          "python": "3.12.16",
+          "scipy": "1.18.1",
+          "yfinance": "1.8.0"
+        },
+        "market_open_at_fetch": true,
+        "parquet_bytes": 152386,
+        "pin_only": false,
+        "pinned_rows": 0,
+        "provider": "yfinance",
+        "q_source": "yfinance:info.trailingAnnualDividendYield",
+        "q_used": 0.0073838374,
+        "r_source": "yfinance:^IRX",
+        "r_used": 0.03986999988555908,
+        "rows": 2584,
+        "slot": "close",
+        "snapshot_ts_utc": "2026-11-05T20:51:15Z",
+        "underlying": "SPY",
+        "underlying_price": 734.72998046875,
+        "unusable_flags": [
+          "zero_bid",
+          "zero_ask",
+          "crossed_market",
+          "wide_spread"
+        ],
+        "usable_pct": 95.86,
+        "usable_rows": 2477
+      },
+      "rows": 2584,
+      "slot": "close"
+    },
+    {
+      "date": "2026-11-11",
+      "hhmm": "1550",
+      "meta": {
+        "date": "2026-11-11",
+        "expiries_fetched": 15,
+        "filters": {
+          "dte_max": 60,
+          "dte_min": 0,
+          "moneyness_pct": 15
+        },
+        "flag_counts": {
+          "crossed_market": 0,
+          "iv_divergence": 189,
+          "missing_oi": 0,
+          "parity_violation": 1118,
+          "stale_last": 1748,
+          "wide_spread": 0,
+          "zero_ask": 13,
+          "zero_bid": 207
+        },
+        "greeks_inputs_defaulted": false,
+        "hhmm": "1550",
+        "library_versions": {
+          "numpy": "2.5.4",
+          "odj": "0.1.0",
+          "pandas": "3.1.0",
+          "pyarrow": "26.0.1",
+          "python": "3.12.16",
+          "scipy": "1.18.1",
+          "yfinance": "1.8.0"
+        },
+        "market_open_at_fetch": true,
+        "parquet_bytes": 186941,
+        "pin_only": false,
+        "pinned_rows": 0,
+        "provider": "yfinance",
+        "q_source": "yfinance:info.trailingAnnualDividendYield",
+        "q_used": 0.007550139,
+        "r_source": "yfinance:^IRX",
+        "r_used": 0.04115000247955322,
+        "rows": 3361,
+        "slot": "close",
+        "snapshot_ts_utc": "2026-11-11T20:58:13Z",
+        "underlying": "SPY",
+        "underlying_price": 759.7100219726562,
+        "unusable_flags": [
+          "zero_bid",
+          "zero_ask",
+          "crossed_market",
+          "wide_spread"
+        ],
+        "usable_pct": 93.84,
+        "usable_rows": 3154
+      },
+      "rows": 3361,
+      "slot": "close"
+    },
+    {
+      "date": "2026-11-12",
+      "hhmm": "0945",
+      "meta": {
+        "date": "2026-11-12",
+        "expiries_fetched": 14,
+        "filters": {
+          "dte_max": 60,
+          "dte_min": 0,
+          "moneyness_pct": 15
+        },
+        "flag_counts": {
+          "crossed_market": 5,
+          "iv_divergence": 115,
+          "missing_oi": 0,
+          "parity_violation": 480,
+          "stale_last": 2789,
+          "wide_spread": 1,
+          "zero_ask": 1816,
+          "zero_bid": 1844
+        },
+        "greeks_inputs_defaulted": false,
+        "hhmm": "0945",
+        "library_versions": {
+          "numpy": "2.5.4",
+          "odj": "0.1.0",
+          "pandas": "3.1.0",
+          "pyarrow": "26.0.1",
+          "python": "3.12.16",
+          "scipy": "1.18.1",
+          "yfinance": "1.8.0"
+        },
+        "market_open_at_fetch": true,
+        "parquet_bytes": 114447,
+        "pin_only": false,
+        "pinned_rows": 0,
+        "provider": "yfinance",
+        "q_source": "yfinance:info.trailingAnnualDividendYield",
+        "q_used": 0.0074515687,
+        "r_source": "yfinance:^IRX",
+        "r_used": 0.0410699987411499,
+        "rows": 3137,
+        "slot": "open",
+        "snapshot_ts_utc": "2026-11-12T14:46:37Z",
+        "underlying": "SPY",
+        "underlying_price": 757.375,
+        "unusable_flags": [
+          "zero_bid",
+          "zero_ask",
+          "crossed_market",
+          "wide_spread"
+        ],
+        "usable_pct": 41.06,
+        "usable_rows": 1288
+      },
+      "rows": 3137,
+      "slot": "open"
+    },
+    {
+      "date": "2026-11-16",
+      "hhmm": "1550",
+      "meta": {
+        "date": "2026-11-16",
+        "expiries_fetched": 16,
+        "filters": {
+          "dte_max": 60,
+          "dte_min": 0,
+          "moneyness_pct": 15
+        },
+        "flag_counts": {
+          "crossed_market": 0,
+          "iv_divergence": 255,
+          "missing_oi": 0,
+          "parity_violation": 1054,
+          "stale_last": 1652,
+          "wide_spread": 0,
+          "zero_ask": 9,
+          "zero_bid": 258
+        },
+        "greeks_inputs_defaulted": false,
+        "hhmm": "1550",
+        "library_versions": {
+          "numpy": "2.5.4",
+          "odj": "0.1.0",
+          "pandas": "3.1.0",
+          "pyarrow": "26.0.1",
+          "python": "3.12.16",
+          "scipy": "1.18.1",
+          "yfinance": "1.8.0"
+        },
+        "market_open_at_fetch": true,
+        "parquet_bytes": 205072,
+        "pin_only": false,
+        "pinned_rows": 0,
+        "provider": "yfinance",
+        "q_source": "yfinance:info.trailingAnnualDividendYield",
+        "q_used": 0.007505601,
+        "r_source": "yfinance:^IRX",
+        "r_used": 0.04125,
+        "rows": 3659,
+        "slot": "close",
+        "snapshot_ts_utc": "2026-11-16T20:50:52Z",
+        "underlying": "SPY",
+        "underlying_price": 739.5,
+        "unusable_flags": [
+          "zero_bid",
+          "zero_ask",
+          "crossed_market",
+          "wide_spread"
+        ],
+        "usable_pct": 92.95,
+        "usable_rows": 3401
+      },
+      "rows": 3659,
+      "slot": "close"
+    },
+    {
+      "date": "2026-11-17",
+      "hhmm": "1550",
+      "meta": {
+        "date": "2026-11-17",
+        "expiries_fetched": 15,
+        "filters": {
+          "dte_max": 60,
+          "dte_min": 0,
+          "moneyness_pct": 15
+        },
+        "flag_counts": {
+          "crossed_market": 0,
+          "iv_divergence": 281,
+          "missing_oi": 0,
+          "parity_violation": 1400,
+          "stale_last": 1368,
+          "wide_spread": 0,
+          "zero_ask": 10,
+          "zero_bid": 198
+        },
+        "greeks_inputs_defaulted": false,
+        "hhmm": "1550",
+        "library_versions": {
+          "numpy": "2.5.4",
+          "odj": "0.1.0",
+          "pandas": "3.1.0",
+          "pyarrow": "26.0.1",
+          "python": "3.12.16",
+          "scipy": "1.18.1",
+          "yfinance": "1.8.0"
+        },
+        "market_open_at_fetch": true,
+        "parquet_bytes": 183008,
+        "pin_only": false,
+        "pinned_rows": 0,
+        "provider": "yfinance",
+        "q_source": "yfinance:info.trailingAnnualDividendYield",
+        "q_used": 0.0076518683,
+        "r_source": "yfinance:^IRX",
+        "r_used": 0.041380000114440915,
+        "rows": 3396,
+        "slot": "close",
+        "snapshot_ts_utc": "2026-11-17T20:51:01Z",
+        "underlying": "SPY",
+        "underlying_price": 729.6099853515625,
+        "unusable_flags": [
+          "zero_bid",
+          "zero_ask",
+          "crossed_market",
+          "wide_spread"
+        ],
+        "usable_pct": 94.17,
+        "usable_rows": 3198
+      },
+      "rows": 3396,
+      "slot": "close"
+    },
+    {
+      "date": "2026-11-18",
+      "hhmm": "1550",
+      "meta": {
+        "date": "2026-11-18",
+        "expiries_fetched": 14,
+        "filters": {
+          "dte_max": 60,
+          "dte_min": 0,
+          "moneyness_pct": 15
+        },
+        "flag_counts": {
+          "crossed_market": 0,
+          "iv_divergence": 232,
+          "missing_oi": 0,
+          "parity_violation": 1022,
+          "stale_last": 1616,
+          "wide_spread": 0,
+          "zero_ask": 13,
+          "zero_bid": 186
+        },
+        "greeks_inputs_defaulted": false,
+        "hhmm": "1550",
+        "library_versions": {
+          "numpy": "2.5.4",
+          "odj": "0.1.0",
+          "pandas": "3.1.0",
+          "pyarrow": "26.0.1",
+          "python": "3.12.16",
+          "scipy": "1.18.1",
+          "yfinance": "1.8.0"
+        },
+        "market_open_at_fetch": true,
+        "parquet_bytes": 181805,
+        "pin_only": false,
+        "pinned_rows": 0,
+        "provider": "yfinance",
+        "q_source": "yfinance:info.trailingAnnualDividendYield",
+        "q_used": 0.007730326,
+        "r_source": "yfinance:^IRX",
+        "r_used": 0.041449999809265135,
+        "rows": 3176,
+        "slot": "close",
+        "snapshot_ts_utc": "2026-11-18T20:51:08Z",
+        "underlying": "SPY",
+        "underlying_price": 729.9400024414062,
+        "unusable_flags": [
+          "zero_bid",
+          "zero_ask",
+          "crossed_market",
+          "wide_spread"
+        ],
+        "usable_pct": 94.14,
+        "usable_rows": 2990
+      },
+      "rows": 3176,
+      "slot": "close"
+    },
+    {
+      "date": "2026-11-19",
+      "hhmm": "1550",
+      "meta": {
+        "date": "2026-11-19",
+        "expiries_fetched": 13,
+        "filters": {
+          "dte_max": 60,
+          "dte_min": 0,
+          "moneyness_pct": 15
+        },
+        "flag_counts": {
+          "crossed_market": 0,
+          "iv_divergence": 372,
+          "missing_oi": 0,
+          "parity_violation": 2356,
+          "stale_last": 1103,
+          "wide_spread": 0,
+          "zero_ask": 9,
+          "zero_bid": 161
+        },
+        "greeks_inputs_defaulted": false,
+        "hhmm": "1550",
+        "library_versions": {
+          "numpy": "2.5.4",
+          "odj": "0.1.0",
+          "pandas": "3.1.0",
+          "pyarrow": "26.0.1",
+          "python": "3.12.16",
+          "scipy": "1.18.1",
+          "yfinance": "1.8.0"
+        },
+        "market_open_at_fetch": true,
+        "parquet_bytes": 171294,
+        "pin_only": false,
+        "pinned_rows": 0,
+        "provider": "yfinance",
+        "q_source": "yfinance:info.trailingAnnualDividendYield",
+        "q_used": 0.00775404,
+        "r_source": "yfinance:^IRX",
+        "r_used": 0.041470003128051755,
+        "rows": 2990,
+        "slot": "close",
+        "snapshot_ts_utc": "2026-11-19T20:51:00Z",
+        "underlying": "SPY",
+        "underlying_price": 720.1699829101562,
+        "unusable_flags": [
+          "zero_bid",
+          "zero_ask",
+          "crossed_market",
+          "wide_spread"
+        ],
+        "usable_pct": 94.62,
+        "usable_rows": 2829
+      },
+      "rows": 2990,
+      "slot": "close"
+    },
+    {
+      "date": "2026-11-20",
+      "hhmm": "1550",
+      "meta": {
+        "date": "2026-11-20",
+        "expiries_fetched": 12,
+        "filters": {
+          "dte_max": 60,
+          "dte_min": 0,
+          "moneyness_pct": 15
+        },
+        "flag_counts": {
+          "crossed_market": 1,
+          "iv_divergence": 166,
+          "missing_oi": 0,
+          "parity_violation": 1738,
+          "stale_last": 920,
+          "wide_spread": 0,
+          "zero_ask": 3,
+          "zero_bid": 237
+        },
+        "greeks_inputs_defaulted": false,
+        "hhmm": "1550",
+        "library_versions": {
+          "numpy": "2.5.4",
+          "odj": "0.1.0",
+          "pandas": "3.1.0",
+          "pyarrow": "26.0.1",
+          "python": "3.12.16",
+          "scipy": "1.18.1",
+          "yfinance": "1.8.0"
+        },
+        "market_open_at_fetch": true,
+        "parquet_bytes": 154524,
+        "pin_only": false,
+        "pinned_rows": 0,
+        "provider": "yfinance",
+        "q_source": "yfinance:info.trailingAnnualDividendYield",
+        "q_used": 0.007909258,
+        "r_source": "yfinance:^IRX",
+        "r_used": 0.04122000217437744,
+        "rows": 2592,
+        "slot": "close",
+        "snapshot_ts_utc": "2026-11-20T20:50:59Z",
+        "underlying": "SPY",
+        "underlying_price": 692.6099853515625,
+        "unusable_flags": [
+          "zero_bid",
+          "zero_ask",
+          "crossed_market",
+          "wide_spread"
+        ],
+        "usable_pct": 90.82,
+        "usable_rows": 2354
+      },
+      "rows": 2592,
+      "slot": "close"
+    },
+    {
+      "date": "2026-11-23",
+      "hhmm": "1550",
+      "meta": {
+        "date": "2026-11-23",
+        "expiries_fetched": 14,
+        "filters": {
+          "dte_max": 60,
+          "dte_min": 0,
+          "moneyness_pct": 15
+        },
+        "flag_counts": {
+          "crossed_market": 0,
+          "iv_divergence": 384,
+          "missing_oi": 1,
+          "parity_violation": 1278,
+          "stale_last": 1625,
+          "wide_spread": 0,
+          "zero_ask": 18,
+          "zero_bid": 279
+        },
+        "greeks_inputs_defaulted": false,
+        "hhmm": "1550",
+        "library_versions": {
+          "numpy": "2.5.4",
+          "odj": "0.1.0",
+          "pandas": "3.1.0",
+          "pyarrow": "26.0.1",
+          "python": "3.12.16",
+          "scipy": "1.18.1",
+          "yfinance": "1.8.0"
+        },
+        "market_open_at_fetch": true,
+        "parquet_bytes": 187929,
+        "pin_only": false,
+        "pinned_rows": 0,
+        "provider": "yfinance",
+        "q_source": "yfinance:info.trailingAnnualDividendYield",
+        "q_used": 0.008208058,
+        "r_source": "yfinance:^IRX",
+        "r_used": 0.041470003128051755,
+        "rows": 3509,
+        "slot": "close",
+        "snapshot_ts_utc": "2026-11-23T20:51:07Z",
+        "underlying": "SPY",
+        "underlying_price": 722.4349975585938,
+        "unusable_flags": [
+          "zero_bid",
+          "zero_ask",
+          "crossed_market",
+          "wide_spread"
+        ],
+        "usable_pct": 92.05,
+        "usable_rows": 3230
+      },
+      "rows": 3509,
+      "slot": "close"
+    },
+    {
+      "date": "2026-11-24",
+      "hhmm": "1550",
+      "meta": {
+        "date": "2026-11-24",
+        "expiries_fetched": 13,
+        "filters": {
+          "dte_max": 60,
+          "dte_min": 0,
+          "moneyness_pct": 15
+        },
+        "flag_counts": {
+          "crossed_market": 0,
+          "iv_divergence": 366,
+          "missing_oi": 1,
+          "parity_violation": 1856,
+          "stale_last": 1678,
+          "wide_spread": 0,
+          "zero_ask": 17,
+          "zero_bid": 363
+        },
+        "greeks_inputs_defaulted": false,
+        "hhmm": "1550",
+        "library_versions": {
+          "numpy": "2.5.4",
+          "odj": "0.1.0",
+          "pandas": "3.1.0",
+          "pyarrow": "26.0.1",
+          "python": "3.12.16",
+          "scipy": "1.18.1",
+          "yfinance": "1.8.0"
+        },
+        "market_open_at_fetch": true,
+        "parquet_bytes": 177318,
+        "pin_only": false,
+        "pinned_rows": 0,
+        "provider": "yfinance",
+        "q_source": "yfinance:info.trailingAnnualDividendYield",
+        "q_used": 0.007838957,
+        "r_source": "yfinance:^IRX",
+        "r_used": 0.041680002212524415,
+        "rows": 3204,
+        "slot": "close",
+        "snapshot_ts_utc": "2026-11-24T20:50:52Z",
+        "underlying": "SPY",
+        "underlying_price": 718.239990234375,
+        "unusable_flags": [
+          "zero_bid",
+          "zero_ask",
+          "crossed_market",
+          "wide_spread"
+        ],
+        "usable_pct": 88.67,
+        "usable_rows": 2841
+      },
+      "rows": 3204,
+      "slot": "close"
+    },
+    {
+      "date": "2026-11-25",
+      "hhmm": "1550",
+      "meta": {
+        "date": "2026-11-25",
+        "expiries_fetched": 14,
+        "filters": {
+          "dte_max": 60,
+          "dte_min": 0,
+          "moneyness_pct": 15
+        },
+        "flag_counts": {
+          "crossed_market": 0,
+          "iv_divergence": 245,
+          "missing_oi": 5,
+          "parity_violation": 2296,
+          "stale_last": 1576,
+          "wide_spread": 0,
+          "zero_ask": 14,
+          "zero_bid": 290
+        },
+        "greeks_inputs_defaulted": false,
+        "hhmm": "1550",
+        "library_versions": {
+          "numpy": "2.5.4",
+          "odj": "0.1.0",
+          "pandas": "3.1.0",
+          "pyarrow": "26.0.1",
+          "python": "3.12.16",
+          "scipy": "1.18.1",
+          "yfinance": "1.8.0"
+        },
+        "market_open_at_fetch": true,
+        "parquet_bytes": 186452,
+        "pin_only": false,
+        "pinned_rows": 0,
+        "provider": "yfinance",
+        "q_source": "yfinance:info.trailingAnnualDividendYield",
+        "q_used": 0.007877236,
+        "r_source": "yfinance:^IRX",
+        "r_used": 0.041549997329711916,
+        "rows": 3403,
+        "slot": "close",
+        "snapshot_ts_utc": "2026-11-25T20:50:55Z",
+        "underlying": "SPY",
+        "underlying_price": 717.3900146484375,
+        "unusable_flags": [
+          "zero_bid",
+          "zero_ask",
+          "crossed_market",
+          "wide_spread"
+        ],
+        "usable_pct": 91.48,
+        "usable_rows": 3113
+      },
+      "rows": 3403,
+      "slot": "close"
+    },
+    {
+      "date": "2026-11-30",
+      "hhmm": "1550",
+      "meta": {
+        "date": "2026-11-30",
+        "expiries_fetched": 16,
+        "filters": {
+          "dte_max": 60,
+          "dte_min": 0,
+          "moneyness_pct": 15
+        },
+        "flag_counts": {
+          "crossed_market": 0,
+          "iv_divergence": 291,
+          "missing_oi": 5,
+          "parity_violation": 1602,
+          "stale_last": 1982,
+          "wide_spread": 0,
+          "zero_ask": 15,
+          "zero_bid": 388
+        },
+        "greeks_inputs_defaulted": false,
+        "hhmm": "1550",
+        "library_versions": {
+          "numpy": "2.5.4",
+          "odj": "0.1.0",
+          "pandas": "3.1.0",
+          "pyarrow": "26.0.1",
+          "python": "3.12.16",
+          "scipy": "1.18.1",
+          "yfinance": "1.8.0"
+        },
+        "market_open_at_fetch": true,
+        "parquet_bytes": 196619,
+        "pin_only": false,
+        "pinned_rows": 0,
+        "provider": "yfinance",
+        "q_source": "yfinance:info.trailingAnnualDividendYield",
+        "q_used": 0.0077740555,
+        "r_source": "yfinance:^IRX",
+        "r_used": 0.041470003128051755,
+        "rows": 3686,
+        "slot": "close",
+        "snapshot_ts_utc": "2026-11-30T20:51:03Z",
+        "underlying": "SPY",
+        "underlying_price": 735.0999755859375,
+        "unusable_flags": [
+          "zero_bid",
+          "zero_ask",
+          "crossed_market",
+          "wide_spread"
+        ],
+        "usable_pct": 89.47,
+        "usable_rows": 3298
+      },
+      "rows": 3686,
+      "slot": "close"
+    }
+  ],
+  "underlying": "SPY"
+}
