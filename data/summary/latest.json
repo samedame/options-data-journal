@@ -2,40 +2,40 @@
   "bots": {},
   "data_collection": {
     "IWM": {
-      "days_collected": 16,
+      "days_collected": 17,
       "first_date": "2026-11-04",
-      "last_date": "2026-12-04",
-      "last_snapshot_status": "failed",
-      "last_snapshot_ts_utc": "2026-12-04T20:51:05Z",
-      "last_usable_pct": 88.96,
-      "snapshots": 18
+      "last_date": "2026-12-07",
+      "last_snapshot_status": "ok",
+      "last_snapshot_ts_utc": "2026-12-07T20:51:12Z",
+      "last_usable_pct": 93.51,
+      "snapshots": 19
     },
     "QQQ": {
-      "days_collected": 17,
+      "days_collected": 18,
       "first_date": "2026-11-04",
-      "last_date": "2026-12-04",
-      "last_snapshot_status": "failed",
-      "last_snapshot_ts_utc": "2026-12-04T20:51:01Z",
-      "last_usable_pct": 94.02,
-      "snapshots": 20
+      "last_date": "2026-12-07",
+      "last_snapshot_status": "ok",
+      "last_snapshot_ts_utc": "2026-12-07T20:51:06Z",
+      "last_usable_pct": 94.11,
+      "snapshots": 21
     },
     "SPY": {
-      "days_collected": 17,
+      "days_collected": 18,
       "first_date": "2026-11-04",
-      "last_date": "2026-12-04",
-      "last_snapshot_status": "failed",
-      "last_snapshot_ts_utc": "2026-12-04T20:50:56Z",
-      "last_usable_pct": 92.17,
-      "snapshots": 18
+      "last_date": "2026-12-07",
+      "last_snapshot_status": "ok",
+      "last_snapshot_ts_utc": "2026-12-07T20:51:00Z",
+      "last_usable_pct": 93.14,
+      "snapshots": 19
     }
   },
   "disclaimer": "Snapshot marks come from delayed, indicative Yahoo Finance data taken twice daily; shadow outcomes are approximations, not a tick-accurate replay.",
-  "generated_at_utc": "2026-12-07T14:46:35Z",
+  "generated_at_utc": "2026-12-07T20:50:53Z",
   "heartbeat": {
     "snapshot": {
-      "last_slot": "2026-12-04/close",
-      "last_status": "failed",
-      "last_success_utc": "2026-12-04T20:51:05Z"
+      "last_slot": "2026-12-07/close",
+      "last_status": "ok",
+      "last_success_utc": "2026-12-07T20:51:12Z"
     },
     "weekly_report": {
       "last_slot": "2026-W49",
