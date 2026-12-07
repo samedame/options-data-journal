@@ -30,7 +30,7 @@
     }
   },
   "disclaimer": "Snapshot marks come from delayed, indicative Yahoo Finance data taken twice daily; shadow outcomes are approximations, not a tick-accurate replay.",
-  "generated_at_utc": "2026-12-07T04:05:52Z",
+  "generated_at_utc": "2026-12-07T04:05:54Z",
   "heartbeat": {
     "snapshot": {
       "last_slot": "2026-12-04/close",
