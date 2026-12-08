@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-08",
+  "slots": {
+    "close": {
+      "dividend_yield": {
+        "IWM": {
+          "source": "yfinance:info.trailingAnnualDividendYield",
+          "ts_utc": "2026-12-08T20:50:55Z",
+          "value": 0.0074307397
+        },
+        "QQQ": {
+          "source": "yfinance:info.trailingAnnualDividendYield",
+          "ts_utc": "2026-12-08T20:50:55Z",
+          "value": 0.0027477646
+        },
+        "SPY": {
+          "source": "yfinance:info.trailingAnnualDividendYield",
+          "ts_utc": "2026-12-08T20:50:55Z",
+          "value": 0.007851457
+        }
+      },
+      "rate": {
+        "source": "yfinance:^IRX",
+        "ts_utc": "2026-12-08T20:50:54Z",
+        "value": 0.04247000217437744
+      },
+      "vix": {
+        "source": "yfinance:^VIX",
+        "ts_utc": "2026-12-08T20:50:54Z",
+        "value": 21.700000762939453
+      },
+      "vix3m": {
+        "source": "yfinance:^VIX3M",
+        "ts_utc": "2026-12-08T20:50:54Z",
+        "value": 22.719999313354492
+      },
+      "vix9d": {
+        "source": "yfinance:^VIX9D",
+        "ts_utc": "2026-12-08T20:50:54Z",
+        "value": 23.469999313354492
+      },
+      "vxn": {
+        "source": "yfinance:^VXN",
+        "ts_utc": "2026-12-08T20:50:54Z",
+        "value": 32.44
+      }
+    }
+  }
+}
