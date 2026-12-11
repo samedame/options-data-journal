@@ -8,9 +8,69 @@
       "last_status": "failed",
       "last_success_utc": "2026-12-10T20:51:12Z",
       "slots": {
+        "2026-11-04/close": {
+          "status": "ok",
+          "ts_utc": "2026-11-04T20:51:24Z"
+        },
+        "2026-11-05/close": {
+          "status": "ok",
+          "ts_utc": "2026-11-05T20:51:25Z"
+        },
+        "2026-11-05/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-05T14:46:49Z"
+        },
+        "2026-11-09/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-09T14:46:49Z"
+        },
+        "2026-11-11/close": {
+          "status": "ok",
+          "ts_utc": "2026-11-11T20:58:23Z"
+        },
+        "2026-11-12/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-12T14:46:48Z"
+        },
+        "2026-11-16/close": {
+          "status": "ok",
+          "ts_utc": "2026-11-16T20:51:04Z"
+        },
+        "2026-11-16/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-16T14:46:27Z"
+        },
+        "2026-11-17/close": {
+          "status": "ok",
+          "ts_utc": "2026-11-17T20:51:10Z"
+        },
+        "2026-11-17/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-17T14:46:27Z"
+        },
+        "2026-11-18/close": {
+          "status": "ok",
+          "ts_utc": "2026-11-18T20:51:18Z"
+        },
+        "2026-11-18/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-18T14:46:23Z"
+        },
+        "2026-11-19/close": {
+          "status": "ok",
+          "ts_utc": "2026-11-19T20:51:09Z"
+        },
+        "2026-11-19/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-19T14:46:38Z"
+        },
         "2026-11-20/close": {
           "status": "ok",
           "ts_utc": "2026-11-20T20:51:08Z"
+        },
+        "2026-11-20/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-20T14:46:27Z"
         },
         "2026-11-23/close": {
           "status": "ok",
