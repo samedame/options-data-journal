@@ -5,7 +5,7 @@
       "days_collected": 29,
       "first_date": "2026-11-04",
       "last_date": "2026-12-23",
-      "last_snapshot_status": "ok",
+      "last_snapshot_status": "failed",
       "last_snapshot_ts_utc": "2026-12-23T20:51:09Z",
       "last_usable_pct": 87.08,
       "snapshots": 32
@@ -14,27 +14,27 @@
       "days_collected": 30,
       "first_date": "2026-11-04",
       "last_date": "2026-12-23",
-      "last_snapshot_status": "ok",
+      "last_snapshot_status": "failed",
       "last_snapshot_ts_utc": "2026-12-23T20:51:05Z",
       "last_usable_pct": 90.37,
       "snapshots": 36
     },
     "SPY": {
-      "days_collected": 30,
+      "days_collected": 31,
       "first_date": "2026-11-04",
-      "last_date": "2026-12-23",
-      "last_snapshot_status": "ok",
-      "last_snapshot_ts_utc": "2026-12-23T20:51:01Z",
-      "last_usable_pct": 88.32,
-      "snapshots": 32
+      "last_date": "2026-12-24",
+      "last_snapshot_status": "failed",
+      "last_snapshot_ts_utc": "2026-12-24T14:46:17Z",
+      "last_usable_pct": 37.04,
+      "snapshots": 33
     }
   },
   "disclaimer": "Snapshot marks come from delayed, indicative Yahoo Finance data taken twice daily; shadow outcomes are approximations, not a tick-accurate replay.",
-  "generated_at_utc": "2026-12-23T20:51:12Z",
+  "generated_at_utc": "2026-12-24T14:46:12Z",
   "heartbeat": {
     "snapshot": {
       "last_slot": "2026-12-23/close",
-      "last_status": "ok",
+      "last_status": "failed",
       "last_success_utc": "2026-12-23T20:51:10Z"
     },
     "weekly_report": {
