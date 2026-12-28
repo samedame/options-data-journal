@@ -30,7 +30,7 @@
     }
   },
   "disclaimer": "Snapshot marks come from delayed, indicative Yahoo Finance data taken twice daily; shadow outcomes are approximations, not a tick-accurate replay.",
-  "generated_at_utc": "2026-12-24T14:46:29Z",
+  "generated_at_utc": "2026-12-28T02:43:28Z",
   "heartbeat": {
     "snapshot": {
       "last_slot": "2026-12-23/close",
@@ -38,9 +38,9 @@
       "last_success_utc": "2026-12-23T20:51:10Z"
     },
     "weekly_report": {
-      "last_slot": "2026-W51",
+      "last_slot": "2026-W52",
       "last_status": "ok",
-      "last_success_utc": "2026-12-21T01:55:04Z"
+      "last_success_utc": "2026-12-28T02:43:28Z"
     }
   },
   "min_sample": 30,
