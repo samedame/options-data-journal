@@ -8,6 +8,154 @@
       "last_status": "failed",
       "last_success_utc": "2026-12-29T20:51:10Z",
       "slots": {
+        "2026-11-04/close": {
+          "status": "ok",
+          "ts_utc": "2026-11-04T20:51:24Z"
+        },
+        "2026-11-05/close": {
+          "status": "ok",
+          "ts_utc": "2026-11-05T20:51:25Z"
+        },
+        "2026-11-05/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-05T14:46:49Z"
+        },
+        "2026-11-09/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-09T14:46:49Z"
+        },
+        "2026-11-11/close": {
+          "status": "ok",
+          "ts_utc": "2026-11-11T20:58:23Z"
+        },
+        "2026-11-12/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-12T14:46:48Z"
+        },
+        "2026-11-16/close": {
+          "status": "ok",
+          "ts_utc": "2026-11-16T20:51:04Z"
+        },
+        "2026-11-16/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-16T14:46:27Z"
+        },
+        "2026-11-17/close": {
+          "status": "ok",
+          "ts_utc": "2026-11-17T20:51:10Z"
+        },
+        "2026-11-17/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-17T14:46:27Z"
+        },
+        "2026-11-18/close": {
+          "status": "ok",
+          "ts_utc": "2026-11-18T20:51:18Z"
+        },
+        "2026-11-18/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-18T14:46:23Z"
+        },
+        "2026-11-19/close": {
+          "status": "ok",
+          "ts_utc": "2026-11-19T20:51:09Z"
+        },
+        "2026-11-19/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-19T14:46:38Z"
+        },
+        "2026-11-20/close": {
+          "status": "ok",
+          "ts_utc": "2026-11-20T20:51:08Z"
+        },
+        "2026-11-20/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-20T14:46:27Z"
+        },
+        "2026-11-23/close": {
+          "status": "ok",
+          "ts_utc": "2026-11-23T20:51:17Z"
+        },
+        "2026-11-23/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-23T14:46:26Z"
+        },
+        "2026-11-24/close": {
+          "status": "ok",
+          "ts_utc": "2026-11-24T20:51:02Z"
+        },
+        "2026-11-24/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-24T14:46:21Z"
+        },
+        "2026-11-25/close": {
+          "status": "ok",
+          "ts_utc": "2026-11-25T20:51:07Z"
+        },
+        "2026-11-25/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-25T14:46:27Z"
+        },
+        "2026-11-27/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-27T14:46:24Z"
+        },
+        "2026-11-30/close": {
+          "status": "ok",
+          "ts_utc": "2026-11-30T20:51:16Z"
+        },
+        "2026-11-30/open": {
+          "status": "failed",
+          "ts_utc": "2026-11-30T14:46:23Z"
+        },
+        "2026-12-01/close": {
+          "status": "ok",
+          "ts_utc": "2026-12-01T20:51:07Z"
+        },
+        "2026-12-01/open": {
+          "status": "failed",
+          "ts_utc": "2026-12-01T14:46:31Z"
+        },
+        "2026-12-02/close": {
+          "status": "ok",
+          "ts_utc": "2026-12-02T20:51:12Z"
+        },
+        "2026-12-02/open": {
+          "status": "failed",
+          "ts_utc": "2026-12-02T14:46:29Z"
+        },
+        "2026-12-03/close": {
+          "status": "ok",
+          "ts_utc": "2026-12-03T20:51:11Z"
+        },
+        "2026-12-03/open": {
+          "status": "failed",
+          "ts_utc": "2026-12-03T14:46:20Z"
+        },
+        "2026-12-04/close": {
+          "status": "ok",
+          "ts_utc": "2026-12-04T20:51:05Z"
+        },
+        "2026-12-04/open": {
+          "status": "failed",
+          "ts_utc": "2026-12-04T14:46:31Z"
+        },
+        "2026-12-07/close": {
+          "status": "ok",
+          "ts_utc": "2026-12-07T20:51:12Z"
+        },
+        "2026-12-07/open": {
+          "status": "failed",
+          "ts_utc": "2026-12-07T14:46:30Z"
+        },
+        "2026-12-08/close": {
+          "status": "ok",
+          "ts_utc": "2026-12-08T20:51:12Z"
+        },
+        "2026-12-08/open": {
+          "status": "failed",
+          "ts_utc": "2026-12-08T14:46:30Z"
+        },
         "2026-12-09/close": {
           "status": "ok",
           "ts_utc": "2026-12-09T20:51:14Z"
