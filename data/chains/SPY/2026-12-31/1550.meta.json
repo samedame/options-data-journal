@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-31",
+  "expiries_fetched": 12,
+  "filters": {
+    "dte_max": 60,
+    "dte_min": 0,
+    "moneyness_pct": 15
+  },
+  "flag_counts": {
+    "crossed_market": 0,
+    "iv_divergence": 236,
+    "missing_oi": 1,
+    "parity_violation": 1096,
+    "stale_last": 1324,
+    "wide_spread": 0,
+    "zero_ask": 18,
+    "zero_bid": 334
+  },
+  "greeks_inputs_defaulted": false,
+  "hhmm": "1550",
+  "library_versions": {
+    "numpy": "2.5.4",
+    "odj": "0.1.0",
+    "pandas": "3.1.0",
+    "pyarrow": "26.0.1",
+    "python": "3.12.16",
+    "scipy": "1.18.1",
+    "yfinance": "1.8.0"
+  },
+  "market_open_at_fetch": true,
+  "parquet_bytes": 140103,
+  "pin_only": false,
+  "pinned_rows": 0,
+  "provider": "yfinance",
+  "q_source": "yfinance:info.trailingAnnualDividendYield",
+  "q_used": 0.0077603105,
+  "r_source": "yfinance:^IRX",
+  "r_used": 0.04307000160217285,
+  "rows": 2553,
+  "slot": "close",
+  "snapshot_ts_utc": "2026-12-31T20:51:01Z",
+  "underlying": "SPY",
+  "underlying_price": 721.4500122070312,
+  "unusable_flags": [
+    "zero_bid",
+    "zero_ask",
+    "crossed_market",
+    "wide_spread"
+  ],
+  "usable_pct": 86.92,
+  "usable_rows": 2219
+}
